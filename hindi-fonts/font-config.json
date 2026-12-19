@@ -1,0 +1,32 @@
+{
+"default_language": "hi",
+"default_font": "Noto Sans Devanagari",
+"fonts": [
+{
+"name": "Noto Sans Devanagari",
+"folder": "hindi-fonts/",
+"usage": "General Hindi text and subtitles"
+},
+{
+"name": "Mukta",
+"folder": "hindi-fonts/",
+"usage": "Titles and modern typography"
+},
+{
+"name": "Hind",
+"folder": "hindi-fonts/",
+"usage": "Clean Hindi captions"
+},
+{
+"name": "Tiro Devanagari Hindi",
+"folder": "hindi-fonts/",
+"usage": "Traditional and editorial typography"
+}
+],
+"text_rendering": {
+"encoding": "UTF-8",
+"preserve_matras": true,
+"preserve_conjuncts": true,
+"check_glyph_support": true
+}
+}
