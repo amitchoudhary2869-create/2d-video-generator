@@ -1,0 +1,27 @@
+{
+"title": "एक जादुई जंगल की कहानी",
+"scenes": [
+{
+"scene_number": 1,
+"title": "जंगल की शुरुआत",
+"duration": 8,
+"background": "सुंदर हरा-भरा जंगल",
+"characters": ["आरव"],
+"action": "आरव जंगल में धीरे-धीरे चलता है",
+"camera": "Wide shot with slow zoom",
+"dialogue": "वाह! कितना सुंदर जंगल है।",
+"sound": "Birds chirping and soft forest ambience"
+},
+{
+"scene_number": 2,
+"title": "रहस्यमयी रोशनी",
+"duration": 7,
+"background": "जंगल के बीच चमकती हुई जगह",
+"characters": ["आरव"],
+"action": "आरव एक रहस्यमयी रोशनी देखता है",
+"camera": "Slow camera push-in",
+"dialogue": "यह रोशनी कहाँ से आ रही है?",
+"sound": "Magical sparkle sound"
+}
+]
+}
