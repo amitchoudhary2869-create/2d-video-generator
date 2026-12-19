@@ -130,3 +130,24 @@ For every scene generate:
 11. Synchronize audio.
 12. Render the final video.
 13.
+Reference Files
+
+Use the following reference files when performing related tasks:
+
+- "references/storytelling.md" - Story writing and script development.
+- "references/animation-guide.md" - Character and object animation.
+- "references/camera-guide.md" - Camera angles and movements.
+- "references/hindi-typography.md" - Hindi text and subtitles.
+- "references/audio-guide.md" - Voiceover, music and sound effects.
+- "references/lip-sync-guide.md" - Lip synchronization.
+- "references/character-consistency.md" - Character identity and consistency.
+- "references/background-consistency.md" - Background consistency.
+- "references/prompt-engineering.md" - Image and animation prompts.
+- "references/master-workflow.md" - Complete video production workflow.
+- "templates/README.md" - Project folder structure and templates.
+- "templates/scene-generator.md" - Scene generation template.
+- "hindi-fonts/font-config.json" - Hindi font configuration.
+
+Always consult the relevant reference files before generating a production plan.
+
+Follow the master workflow for every complete video project.
