@@ -1,0 +1,20 @@
+{
+  "title": "The Honest Woodcutter",
+  "scenes": [
+    {
+      "number": 1,
+      "title": "Woodcutter in Forest",
+      "duration": "10 seconds",
+      "location": "Beautiful Forest",
+      "background": "3D Cartoon Forest",
+      "characters": ["Woodcutter"],
+      "action": "Cutting a tree",
+      "expressions": "Happy",
+      "camera": "Wide cinematic shot",
+      "dialogue": "आज मैं लकड़ी काटूंगा।",
+      "narration": "एक जंगल में लकड़हारा रहता था।",
+      "sound_effects": "Birds and wind",
+      "transition": "Fade In"
+    }
+  ]
+}
