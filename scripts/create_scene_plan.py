@@ -15,7 +15,7 @@ def create_scene_plan(input_file, output_file):
 
     output = []
 
-    output.append("# 2D VIDEO PRODUCTION PLAN\n")
+    output.append("# 3D CARTOON ANIMATION PRODUCTION PLAN\n")
     output.append(f"## Story: {story.get('title', 'Untitled')}\n")
 
     for scene in scenes:
