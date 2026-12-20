@@ -1,70 +1,39 @@
-2D Video Project Templates
+# 3D Cartoon Animation Generator Skill
 
-1. Project Folder Structure
+Create cinematic 3D cartoon animation projects with expressive characters, consistent environments, camera movements and Hindi storytelling.
 
-Every video project should follow this structure:
+## Features
+- 3D cartoon character design
+- Character consistency
+- 3D environment creation
+- Scene-by-scene storytelling
+- Character actions and expressions
+- Cinematic camera movements
+- Lighting and rendering guidance
+- Hindi voice and dialogue instructions
+- Lip-sync planning
+- 9:16 and 16:9 video formats
 
-project-name/
-├── script/
-│   └── script.md
-├── characters/
-├── backgrounds/
-├── scenes/
-├── audio/
-│   ├── voiceover/
-│   ├── music/
-│   └── sound-effects/
-├── subtitles/
-├── renders/
-└── project-notes.md
+## Folder Structure
+- assets/ - Animation assets and resources
+- workflows/ - Production workflows
+- prompts/ - AI generation prompts
+- templates/ - Reusable project templates
+- docs/ - Documentation
+- SKILL.md - Main skill instructions
 
-2. Video Project Information
+## Workflow
+1. Create a story.
+2. Design characters.
+3. Create environments.
+4. Generate scenes.
+5. Plan character movements.
+6. Set camera and lighting.
+7. Add Hindi voice and audio.
+8. Render and review the video.
 
-- Project Name:
-- Video Title:
-- Video Type:
-- Language:
-- Resolution: 1920x1080
-- Frame Rate: 30 FPS
-- Aspect Ratio: 16:9
-- Duration:
-- Art Style:
+## Requirements
+A compatible 3D tool such as Blender or an external 3D generation service is required for actual 3D rendering.
 
-3. Scene Planning Template
-
-For every scene, define:
-
-- Scene Number
-- Scene Duration
-- Background
-- Characters
-- Character Actions
-- Camera Angle
-- Camera Movement
-- Dialogue
-- Voiceover
-- Sound Effects
-- Music
-- Hindi Text
-- Animation Details
-
-4. Production Checklist
-
-- [ ] Script completed
-- [ ] Characters designed
-- [ ] Backgrounds created
-- [ ] Scene planning completed
-- [ ] Voiceover recorded
-- [ ] Sound effects added
-- [ ] Animation completed
-- [ ] Hindi subtitles checked
-- [ ] Final video rendered
-- [ ] Quality check completed
-
-5. Export Settings
-
-- Format: MP4
-- Video Codec: H.264
-- Resolution: 1920x1080
-- Frame Rate: 30 FPS
-- Audio Codec: AAC
+## Output
+Supports planning for vertical 9:16 and landscape 16:9 videos.
