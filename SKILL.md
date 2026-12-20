@@ -1,135 +1,171 @@
 ---
-name: 2d-video-generator
-description: Create professional 2D animated videos, cartoon stories, explainer videos, cinematic scenes and motion graphics with Hindi language and typography support.
+name: 3d-cartoon-animation
+description: Create professional 3D cartoon animated videos, cinematic cartoon stories, Hindi moral stories, expressive 3D characters and animated scenes.
 ---
 
-# 2D Video Generator Skill
+# 3D Cartoon Animation Generator Skill
 
 ## 1. Purpose
-Create high-quality 2D animated videos from user prompts, scripts and stories.
 
-## 2. Video Styles
-- 2D Cartoon Animation
-- Anime Style
-- Cinematic 2D Animation
-- Explainer Videos
-- Motion Graphics
-- Educational Animation
-- Hindi Moral Stories
+Create high-quality 3D cartoon animated videos from user prompts, scripts and stories.
 
-## 3. Scene Generation System
+## 2. Animation Styles
 
-Every video must have a structured scene-by-scene workflow.
+- Pixar-inspired 3D cartoon style
+- Indian 3D cartoon storytelling
+- Stylized 3D characters
+- Cinematic 3D animation
+- Realistic cartoon environments
+- Family-friendly animated stories
 
-For every scene generate:
+## 3. Character Generation
 
+- Create detailed 3D cartoon characters.
+- Maintain consistent faces and body proportions.
+- Maintain consistent clothes, hairstyles and accessories.
+- Support children, adults, elderly people and animals.
+- Create unique character reference descriptions.
+
+## 4. Character Consistency
+
+Every character must maintain:
+- Same face
+- Same hairstyle
+- Same clothes
+- Same body proportions
+- Same colors
+- Same visual identity across all scenes.
+
+## 5. 3D Scene Generation
+
+Every story must have a structured scene-by-scene workflow.
+
+Each scene must include:
 - Scene number
-- Scene title
-- Scene duration
-- Scene description
-- Environment and background
-- Character details
-- Character positions
-- Character expressions
-- Character movements
+- Environment
+- Characters
+- Character actions
+- Facial expressions
 - Camera angle
-- Camera movement
-- Lighting and atmosphere
-- Dialogue and narration
-- Sound effects
-- Transition to next scene
+- Lighting
+- Background details
+- Animation instructions
+- Duration
 
-## 4. Scene Types
+## 6. 3D Environments
 
-- Opening Scene
-- Establishing Scene
-- Character Introduction
-- Dialogue Scene
-- Action Scene
-- Emotional Scene
-- Comedy Scene
-- Transition Scene
-- Climax Scene
-- Ending Scene
+Support:
+- Indian villages
+- Modern cities
+- Houses and rooms
+- Forests and mountains
+- Farms and fields
+- Schools and markets
+- Fantasy environments
 
-## 5. Scene Consistency
+## 7. Character Animation
 
-- Maintain identical character designs across scenes.
-- Maintain consistent clothes, colors and facial features.
-- Maintain background continuity when required.
-- Keep character positions and movements logical.
-- Avoid sudden visual changes.
-- Maintain consistent art style.
-
-## 6. Hindi Language Support
-
-- Support Hindi Unicode.
-- Correct Devanagari matras and conjunct characters.
-- Generate Hindi subtitles.
-- Support Hindi dialogue and narration.
-- Use fonts from hindi-fonts folder.
-
-## 7. Hindi Fonts
-
-- Noto Sans Devanagari
-- Mukta
-- Hind
-- Tiro Devanagari Hindi
-
-## 8. Character Generation
-
-- Character appearance
-- Age and visual description
-- Clothing
-- Hairstyle
-- Body proportions
-- Facial expressions
-- Character reference sheets
-
-## 9. Animation System
-
-- Walking
-- Running
-- Talking
-- Blinking
+Support:
+- Walking and running
+- Talking and listening
+- Sitting and standing
+- Laughing and crying
 - Hand gestures
-- Facial expressions
 - Body movements
-- Lip synchronization
-- Camera animation
+- Facial expressions
+- Natural character interactions
 
-## 10. Audio System
+## 8. Camera System
 
-- Hindi voiceover
-- Character dialogues
+Support:
+- Wide shots
+- Close-up shots
+- Medium shots
+- Tracking shots
+- Camera movements
+- Cinematic angles
+- Establishing shots
+
+## 9. Lighting and Rendering
+
+- Cinematic lighting
+- Natural daylight
+- Sunset lighting
+- Night lighting
+- Soft shadows
+- Ambient lighting
+- High-quality 3D rendering
+
+## 10. Hindi Storytelling
+
+- Hindi moral stories
+- Hindi dialogue
+- Hindi narration
+- Devanagari text support
+- Scene-wise voiceover scripts
+- Emotion-based storytelling
+
+## 11. Audio and Lip Sync
+
+- Hindi voiceover support
+- Character dialogue
 - Background music
 - Sound effects
-- Voice synchronization
+- Character lip-sync instructions
 
-## 11. Video Rendering
+## 12. Video Formats
 
-- 1920x1080 resolution
-- 16:9 aspect ratio
-- 24 or 30 FPS
-- MP4 output
-- Smooth scene transitions
-- Proper audio synchronization
+Support:
+- 9:16 vertical videos
+- 16:9 landscape videos
+- 1:1 square videos
+- HD and Full HD output
 
-## 12. Complete Workflow
+## 13. Scene Continuity
 
-1. Understand the user's prompt.
-2. Generate a complete story.
-3. Divide the story into scenes.
-4. Create a scene-by-scene storyboard.
-5. Generate character designs.
-6. Generate backgrounds.
-7. Create scene-specific animation instructions.
-8. Add dialogues and Hindi narration.
-9. Add subtitles and text.
-10. Add camera movements and transitions.
-11. Synchronize audio.
-12. Render the final video.
-13.
+- Maintain consistent locations.
+- Maintain character positions.
+- Maintain lighting continuity.
+- Maintain clothing and props.
+- Ensure smooth transitions between scenes.
+
+## 14. Production Workflow
+
+1. Understand the user story.
+2. Create character descriptions.
+3. Create character reference sheets.
+4. Divide story into scenes.
+5. Design 3D environments.
+6. Generate scene prompts.
+7. Define character movements.
+8. Define camera and lighting.
+9. Prepare voiceover and sound.
+10. Organize animation and rendering.
+11. Export final video.
+
+## 15. Quality Standards
+
+- High-quality 3D cartoon visuals.
+- Expressive characters.
+- Consistent character appearance.
+- Smooth animation.
+- Cinematic composition.
+- Detailed environments.
+- Emotionally engaging storytelling.
+
+## 16. Output Requirements
+
+Always provide:
+- Character descriptions
+- Scene-by-scene breakdown
+- 3D visual prompts
+- Animation instructions
+- Camera instructions
+- Lighting instructions
+- Hindi dialogue when requested
+- Video format and duration
+
+Create professional, visually consistent and engaging 3D cartoon animations.
 Reference Files
 
 Use the following reference files when performing related tasks:
